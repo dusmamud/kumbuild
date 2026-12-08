@@ -90,12 +90,12 @@
     "tagline": "Tell us what to build."
   },
   "hero": {
-    "badge": "Done-for-you websites for small businesses",
+    "badge": "Done-for-you websites for everyone",
     "ctaOrder": "Order my website",
     "ctaPricing": "See pricing",
-    "headlineA": "A ",
-    "headlineAccent": "professional website",
-    "headlineB": " for your business, ready in 3–5 days.",
+    "headlineA": "",
+    "headlineAccent": "Done-for-you websites",
+    "headlineB": " for everyone — ready in 3–5 days.",
     "note": "Starting at ₹7,999 · Delivery in 3–7 working days · 50% advance · 2 free revisions",
     "subtitle": "We build a fast, mobile-first website for your shop, clinic, tuition centre, salon or restaurant — you just tell us what you need. No code, no design tools, no hassle.",
     "title": "Tell us what to build."
@@ -4033,7 +4033,7 @@
           "label": "working days to launch"
         },
         {
-          "value": "3",
+          "value": "4",
           "label": "languages your site can speak"
         },
         {
@@ -4325,8 +4325,9 @@
   },
   "meta": {
     "home": {
-      "t": "Tell us what to build.",
-      "d": "We build fast, mobile-first websites for shops, clinics, salons, tuition centres and anyone who needs one — preview first, pay when you are happy."
+      "t": "Kumbuild — Done-for-you websites for everyone, from ₹7,999",
+      "d": "Kumbuild builds your professional website — mobile-first, WhatsApp-ready, from ₹7,999. Preview in 3–5 days, pay only when you're happy.",
+      "ogAlt": "Kumbuild — done-for-you websites"
     },
     "about": {
       "t": "About Kumbuild — the people behind your website",

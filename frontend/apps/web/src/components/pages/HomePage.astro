@@ -13,7 +13,6 @@ import HowItWorks from "../HowItWorks.astro";
 import WorkFeatured from "../WorkFeatured.astro";
 import Comparison from "../Comparison.astro";
 import Pricing from "../Pricing.astro";
-import TestimonialsSection from "../TestimonialsSection.astro";
 import FaqSection from "../FaqSection.astro";
 import Technologies from "../Technologies.astro";
 import BlogTeaser from "../BlogTeaser.astro";
@@ -31,9 +30,23 @@ const chips = [
   { icon: "wallet", text: slip.rows[1].v },
   { icon: "refresh-cw", text: slip.rows[3].v },
 ];
+/* FAQPage JSON-LD — must match the visible FAQ section exactly: FaqSection
+   renders with limit={5}, so the same first-5 slice of dict.faq.items.
+   Built from the dict (per locale), not hardcoded, so schema and visible
+   Q&As can never drift apart. Passed via Layout's extraSchema, which
+   renders as its own ld+json script next to the site-wide graph. */
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: dict.faq.items.slice(0, 5).map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 ---
 
-<Layout title={dict.meta.home.t} description={dict.meta.home.d} locale={locale} dict={dict} slug="/" headerTopBg="surface">
+<Layout title={dict.meta.home.t} description={dict.meta.home.d} locale={locale} dict={dict} slug="/" headerTopBg="surface" extraSchema={faqSchema}>
   <Hero dict={dict} locale={locale} />
   <TrustStrip dict={dict} />
   <Marquee dict={dict} />
@@ -52,7 +65,6 @@ const chips = [
     <Included dict={dict} />
   </div>
   <Comparison dict={dict} />
-  <TestimonialsSection dict={dict} />
   <Technologies dict={dict} />
   <Pricing dict={dict} locale={locale} />
   <div data-reveal>

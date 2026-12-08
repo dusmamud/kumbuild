@@ -13,9 +13,26 @@ const fmtDate = (iso: string) =>
     month: "short",
     year: "numeric",
   });
+/* BlogPosting schema (SEO): headline + description + datePublished all
+   from the post's own dict entry. NO dateModified — the dict has no
+   updated date, and inventing one would be false. Author is the
+   Kumbuild team as an Organization (same as blog.kumbuild.com) — the
+   dict has no person author and no author LinkedIn, so no Person
+   author is claimed. */
+const postSchema = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: post.title,
+  description: post.excerpt,
+  image: post.img ? new URL(post.img, Astro.site ?? "https://kumbuild.com").toString() : undefined,
+  datePublished: new Date(`${post.date}T00:00:00`).toISOString(),
+  author: { "@type": "Organization", name: "Kumbuild team" },
+  publisher: { "@type": "Organization", "@id": "https://kumbuild.com/#org", name: "Kumbuild" },
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site ?? "https://kumbuild.com").href,
+};
 ---
 
-<Layout title={post.metaTitle ?? post.title} description={post.excerpt} locale={locale} dict={dict} slug={`/blog/${post.slug}`}>
+<Layout title={post.metaTitle ?? post.title} description={post.excerpt} locale={locale} dict={dict} slug={`/blog/${post.slug}`} extraSchema={postSchema}>
   <article class="mx-auto max-w-6xl px-4 py-14 sm:py-20">
     <div class="mx-auto max-w-prose">
       <a data-reveal href={pageUrl(locale, "/blog")} class="-my-2 inline-flex min-h-[40px] items-center gap-1.5 py-2 text-base font-semibold text-primary-600 transition-colors duration-200 hover:text-primary-700">

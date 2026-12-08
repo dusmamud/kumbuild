@@ -24,9 +24,24 @@ const examples = (examplesByService[item.slug] ?? []).flatMap(
 );
 const chevronIcon = '<path d="m9 18 6-6-6-6"/>';
 const arrowIcon = '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>';
+/* Service schema (SEO): serviceType + provider + areaServed, all from
+   the page's own content. NO offers: Kumbuild sells plans (Starter /
+   Business / Premium), not per-service prices — no page states which
+   plan price a given service costs, so any offers price would be a
+   guess. See pricing page for the real plan prices. */
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: item.title,
+  serviceType: item.title,
+  description: page.intro,
+  provider: { "@id": "https://kumbuild.com/#org" },
+  areaServed: "Worldwide",
+  url: new URL(Astro.url.pathname, Astro.site ?? "https://kumbuild.com").href,
+};
 ---
 
-<Layout title={dict.meta.services[item.slug as keyof typeof dict.meta.services]?.t ?? item.title} description={dict.meta.services[item.slug as keyof typeof dict.meta.services]?.d ?? page.intro} locale={locale} dict={dict} slug={`/services/${item.slug}`}>
+<Layout title={dict.meta.services[item.slug as keyof typeof dict.meta.services]?.t ?? item.title} description={dict.meta.services[item.slug as keyof typeof dict.meta.services]?.d ?? page.intro} locale={locale} dict={dict} slug={`/services/${item.slug}`} extraSchema={serviceSchema}>
   {/* Breadcrumb + intro */}
   <section class="mx-auto max-w-6xl px-4 pt-10 sm:pt-14" data-reveal>
     <nav aria-label="breadcrumb">

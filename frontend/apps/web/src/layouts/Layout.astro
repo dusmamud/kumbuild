@@ -26,6 +26,10 @@ const { title, description, locale, dict, slug, headerTopBg = "paper", extraSche
 const nav = dict.nav;
 const v2 = dict.v2;
 const current = pageUrl(locale, slug);
+/* Homepage title (dict.meta.home.t) is already complete and brand-first —
+   appending " — Kumbuild" would double the brand. Every other page passes
+   a short title and gets the suffix. */
+const fullTitle = slug === "/" ? title : `${title} — Kumbuild`;
 /* SEO: canonical + site identity. Google site name ("Kumbuild", not the
    domain) comes from the WebSite schema below + og:site_name; canonical
    pins every page to kumbuild.com so the *.pages.dev copies of this
@@ -52,12 +56,17 @@ const siteSchema = {
       "@id": "https://kumbuild.com/#website",
       url: "https://kumbuild.com/",
       name: "Kumbuild",
+      alternateName: ["kumbuild.com"],
+      description:
+        "Kumbuild builds your professional website — mobile-first, WhatsApp-ready, from ₹7,999. Preview in 3–5 days, pay only when you're happy.",
+      publisher: { "@id": "https://kumbuild.com/#org" },
       inLanguage: ["en", "hi", "bn", "as"],
     },
     {
       "@type": "Organization",
       "@id": "https://kumbuild.com/#org",
       name: "Kumbuild",
+      alternateName: ["kumbuild.com"],
       url: "https://kumbuild.com/",
       logo: "https://kumbuild.com/logo/kumbuild-logo.png",
       email: "hello@kumbuild.com",
@@ -173,19 +182,22 @@ const noteParts = dict.hero.note.split(" · ");
          so with JS disabled (or blocked) every section stays visible. -->
     <script>document.documentElement.classList.add("js");</script>
     <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important;}</style></noscript>
-    <title>{title} — Kumbuild</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#faf9f6" />
     <link rel="canonical" href={canonical} />
-    <meta property="og:title" content={`${title} — Kumbuild`} />
+    <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content="Kumbuild" />
     <meta property="og:image" content="https://kumbuild.com/og/kumbuild-og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={dict.meta.home.ogAlt} />
     <meta property="og:locale" content={ogLocale} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={`${title} — Kumbuild`} />
+    <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://kumbuild.com/og/kumbuild-og.jpg" />
     <link rel="alternate" hreflang="en" href={altUrl("")} />

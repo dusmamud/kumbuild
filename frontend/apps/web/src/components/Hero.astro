@@ -5,14 +5,16 @@ const { dict, locale } = Astro.props;
 const hero = dict.hero;
 const home = dict.home;
 /* Mini website built in code — crisp at every size, unlike a screenshot.
-   It shows exactly what the customer gets: shop name, products with
-   prices, and the WhatsApp order button. Copy mirrors the ShopMate demo
-   — real products and prices from the ShopMate site
-   (~/workspace/our-work/shopmate/src/lib/data/products.ts). */
+   It shows exactly what the customer gets: shop name, products, and the
+   WhatsApp order button. Copy mirrors the ShopMate demo — real product
+   names from the ShopMate site
+   (~/workspace/our-work/shopmate/src/lib/data/products.ts). Prices are
+   deliberately not shown here: the demo's USD prices would mislead
+   visitors, and no ₹ price may be invented. */
 const miniProducts = [
-  { name: "Smart Watch Series 5", price: "$89.99" },
-  { name: "Wireless Headphones", price: "$59.99" },
-  { name: "Travel Backpack", price: "$39.99" },
+  { name: "Smart Watch Series 5" },
+  { name: "Wireless Headphones" },
+  { name: "Travel Backpack" },
 ];
 ---
 
@@ -103,9 +105,8 @@ const miniProducts = [
               <p class="mt-0.5 text-xs text-muted">Discover The Best Products for You</p>
               <ul class="mt-3 space-y-2">
                 {miniProducts.map((p) => (
-                  <li class="flex items-baseline justify-between gap-3 text-[12.5px]">
+                  <li class="text-[12.5px]">
                     <span class="text-body">{p.name}</span>
-                    <span class="font-semibold tabular-nums text-ink">{p.price}</span>
                   </li>
                 ))}
               </ul>
