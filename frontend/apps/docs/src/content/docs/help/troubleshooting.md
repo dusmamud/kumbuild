@@ -70,7 +70,7 @@ Most problems have a simple cause. Work through the fix listed here first; if it
 **Fix:**
 
 1. Check the payment status in your own UPI or banking app first.
-2. The renewal is ₹2,999/year after your first year and covers hosting, your domain, security updates and backups. Full details: [Payments and renewal](/your-website/payments-and-renewal/).
+2. The renewal is ₹2,999/year after your first year and covers hosting, your domain, small updates, security updates and backups. Full details: [Payments and renewal](/your-website/payments-and-renewal/).
 3. Never pay a renewal link that did not come from our WhatsApp conversation — if you are unsure, ask us before paying.
 
 **Contact us if:** a payment is not showing as received, or you want to confirm a renewal date or amount.

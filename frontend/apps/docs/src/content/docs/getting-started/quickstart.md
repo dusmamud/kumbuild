@@ -7,10 +7,10 @@ No reading marathon. This is the whole journey on one page — five steps, about
 
 ## The five steps
 
-1. **Decide** — pick the package that fits your business: Starter ₹7,999, Business ₹14,999, or Premium ₹24,999. Not sure? Pick the closest one; we confirm the right fit on WhatsApp before any payment. See [What you get](/getting-started/what-you-get/) if you want the details first.
+1. **Decide** — pick the package that fits your business: Starter ₹7,999, Business ₹14,999, Premium ₹24,999, or Store ₹49,999+ for an online shop. Not sure? Pick the closest one; we confirm the right fit on WhatsApp before any payment. See [What you get](/getting-started/what-you-get/) if you want the details first.
 2. **Order** — fill the [order form](https://kumbuild.com/order/). Two minutes: your business details, your package, your photos, your WhatsApp number. Nothing is charged at this step.
 3. **Share your content** — send us your business details, services and prices, and real photos of your shop or work. Phone photos are fine. The checklist is in [Before you order](/getting-started/before-you-order/).
-4. **Preview** — within 3–5 working days of the advance payment and complete content, we send a private preview link on WhatsApp. Check it on your phone, ask for changes — two revision rounds are free.
+4. **Preview** — within 3–5 working days of the advance payment and complete content (5–7 on Starter), we send a private preview link on WhatsApp. Check it on your phone, ask for changes — two revision rounds are free (three on Premium).
 5. **Launch** — approve the preview, pay the remaining 50%, and your website goes live on your domain, usually the same day.
 
 :::tip[The one thing that saves the most time]
@@ -29,7 +29,7 @@ Full details: [Payments and renewal](/your-website/payments-and-renewal/).
 
 ## After launch
 
-Your website keeps running — hosting and security updates are handled by us. Small changes (a price, a photo, timings) are a WhatsApp message away: see [Changes after launch](/your-website/changes-after-launch/). And to start bringing customers in, read [Your first customers online](/grow/your-first-customers-online/).
+Your website keeps running — hosting and security updates are handled by us. Small changes (a price, a photo, timings) are a WhatsApp message away — or, on Business and Premium, a quick edit in your own CMS login: see [Changes after launch](/your-website/changes-after-launch/). And to start bringing customers in, read [Your first customers online](/grow/your-first-customers-online/).
 
 ## Next step
 

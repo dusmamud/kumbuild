@@ -44,7 +44,7 @@ Pretend you have never seen your business. Can you find what you sell, what it c
 
 ## What happens at launch
 
-When you approve the preview and the balance is paid, the site goes live on your domain — usually the same day. We then submit the sitemap to Google so your pages start getting found; new sites take some days to appear in search, which is normal. See [Troubleshooting](/help/troubleshooting/) if anything looks off after launch.
+When you approve the preview and the balance is paid, the site goes live on your domain — usually the same day. We then submit the sitemap to Google and Bing so your pages start getting found; new sites take some days to appear in search, which is normal. On Business and Premium, we also set up Search Console and Analytics, and your Google Business Profile with a reviews section. See [Troubleshooting](/help/troubleshooting/) if anything looks off after launch.
 
 ## Next step
 

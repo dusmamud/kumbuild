@@ -14,7 +14,7 @@ This is the single most important thing after launch. When someone nearby search
 - **Keep the hours current.** Wrong timings lose visits silently — a customer who arrives to a closed shop rarely comes back.
 - **Reply to every review**, good or bad, in your own words. A reply shows future customers that a real person is behind the business.
 
-We give you guidance for the Maps listing when your site launches — see [Get found on Google](/grow/get-found-on-google/).
+On Business and Premium we set up your Google Business Profile for you when your site launches; on Starter we guide you through it — see [Get found on Google](/grow/get-found-on-google/).
 
 ## 2. Ask happy customers for Google reviews
 
@@ -22,6 +22,7 @@ A steady trickle of real reviews is the strongest local signal there is — stro
 
 - **Ask at the right moment** — right after a happy customer pays, or when they compliment your work.
 - **Make it easy** — send them your website or Maps link on WhatsApp; one tap should get them to the review box.
+- **On Premium, this is built in** — a review-request system with a QR code, link and ready WhatsApp templates makes asking a one-tap job.
 - **Never buy reviews, and never write your own.** Fake reviews get removed and damage trust; a few honest ones beat dozens of suspicious ones.
 
 ## 3. Share your website everywhere you already talk to customers
@@ -32,7 +33,7 @@ A steady trickle of real reviews is the strongest local signal there is — stro
 
 ## 4. Keep the basics fresh
 
-- Prices, timings and phone number current — on the website (message us, see [Changes after launch](/your-website/changes-after-launch/)) and on your Maps listing.
+- Prices, timings and phone number current — on the website (your CMS login on Business and Premium, or message us on Starter — see [Changes after launch](/your-website/changes-after-launch/)) and on your Maps listing.
 - If you add a service or change a price, tell us the same day. An out-of-date website quietly costs you customers.
 
 ## 5. Write about what customers ask you

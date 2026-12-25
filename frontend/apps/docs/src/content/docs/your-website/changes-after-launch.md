@@ -7,7 +7,11 @@ Your business changes — prices move, new products arrive, timings shift. Your 
 
 ## Small changes
 
-Message us on WhatsApp with what needs changing: a price, a photo, a phone number, opening hours. Small text and photo changes are turned around quickly, and you do not need to touch any dashboard or editor.
+**On Business and Premium**, you have your own CMS login — change prices, photos, offers, timings, blog posts and listings yourself, any time. Only the safe fields are open, so the design cannot break.
+
+**On Starter**, message us on WhatsApp with what needs changing: a price, a photo, a phone number, opening hours. Small changes are done for you and covered by the yearly renewal.
+
+Want us to handle changes every month, with a visitor report? That is the optional Care plan (₹999/month) — your site runs fine without it. See [Payments and renewal](/your-website/payments-and-renewal/).
 
 ## Bigger changes
 

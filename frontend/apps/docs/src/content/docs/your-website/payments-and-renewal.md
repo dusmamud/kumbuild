@@ -33,13 +33,23 @@ Work starts when the advance arrives, and the website goes live when the balance
 
 Your package includes the first year. After that, a yearly renewal of **₹2,999/year** keeps everything running:
 
-- Hosting and your domain renewal
+- Domain renewal and hosting
+- Small updates — a price, timings, a phone number, a line or two
 - Security updates and backups
+- A full site health check once a year
 - Your website staying live and fast
 
 See the [maintenance page](https://kumbuild.com/maintenance/) for everything the renewal covers.
 
 We remind you on WhatsApp before the renewal date — nothing is charged silently. If you choose not to renew, your website's files and domain are still yours; see [How Kumbuild works](/getting-started/how-kumbuild-works/#what-you-own).
+
+## The optional Care plan
+
+The Care plan (₹999/month or ₹9,999/year) is optional. It covers monthly changes done for you, a visitor report in simple language, Google review monitoring and replies, and first-priority answers on WhatsApp. Business includes 1 month free and Premium includes 3 months free; after that it continues only if you want it. Your website runs fine without it.
+
+## Paying in instalments
+
+On Premium and Store, you can split the payment into 2–3 instalments instead of the usual 50/50 — tell us on WhatsApp before the advance and we will set it up.
 
 ## Refunds
 

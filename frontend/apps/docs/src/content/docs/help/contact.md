@@ -13,6 +13,8 @@ Message us on WhatsApp and a person who knows your website will answer — not a
 
 [Chat on WhatsApp](https://wa.me/919181764691)
 
+Premium package? You can call us as well as message — support on call is included.
+
 ## Email
 
 Prefer email? Write to [hello@kumbuild.com](mailto:hello@kumbuild.com). WhatsApp is faster, but every email gets an answer.

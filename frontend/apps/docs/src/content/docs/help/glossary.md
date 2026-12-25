@@ -9,6 +9,14 @@ Technical words, explained the way we would explain them in person. If a guide u
 
 A simple count of how many people visit your website, which pages they look at, and where they came from. It tells you what customers are interested in — not who they are.
 
+## Care plan
+
+An optional monthly plan (₹999/month): small changes done for you every month, a visitor report in simple language, Google review monitoring and first-priority answers. Your website runs fine without it.
+
+## CMS
+
+The login where you change your own website — prices, photos, offers, timings, blog posts. Included on Business and Premium. Only safe fields are open, so the design cannot break. Starter has no CMS; small changes are done for you over WhatsApp.
+
 ## Domain
 
 Your website's address — the name customers type to reach you, for example `kumbuild.com`. You own it, and it is yours to keep even if you leave Kumbuild.
@@ -35,7 +43,7 @@ A website that rearranges itself to fit whatever screen opens it — phone, tabl
 
 ## Revision round
 
-One collected list of changes you ask for after seeing your preview. Two revision rounds are free with every package — send your changes together in one message and your preview gets updated faster. See [Preview and revisions](/your-website/preview-and-revisions/).
+One collected list of changes you ask for after seeing your preview. Two revision rounds are free with every package (three on Premium) — send your changes together in one message and your preview gets updated faster. See [Preview and revisions](/your-website/preview-and-revisions/).
 
 ## SEO (Search Engine Optimisation)
 

@@ -7,6 +7,8 @@ Your website is only as good as the content on it. You do not need professional 
 
 ## Your text
 
+On Business and Premium, copywriting for up to 10 pages is included — you give us the facts (services, prices, timings) and we write the text. The tips below still help, because good facts make good pages. On Starter, your words go on the site, so write them like this:
+
 - **Write like you talk to a customer.** "We repair all brands of washing machines at your home, same day in most areas" beats a paragraph of formal language.
 - **Keep it short.** One or two lines per service is enough. Customers scan; they do not read essays.
 - **Prices must be current.** A wrong price on the site is worse than no price — check every number before you send it, and tell us on WhatsApp the moment one changes.
@@ -18,7 +20,7 @@ Photos are the single biggest difference between a website that looks real and o
 
 - **Send originals, not screenshots.** Screenshots are smaller, blurrier versions of the real photo — send the photo itself from your gallery.
 - **Good light beats a good camera.** Daylight, or your shop lights on full. Avoid dark, blurry, or tilted shots.
-- **Show the real thing.** Your shop front, your products, your work in progress, your team. Stock photos from the internet make the site look generic — and customers notice.
+- **Show the real thing.** Your shop front, your products, your work in progress, your team. Where you have no photo, quality stock photos are included — but real photos of your own business always build more trust.
 - **Aim for 5–10 photos** to start: shop front, inside the shop, 3–4 products or services, and your team if you like.
 - **Tidy the frame.** Move the clutter out of shot, wipe the lens, and take one step back so the subject has breathing room.
 
@@ -36,7 +38,7 @@ If you send photos on WhatsApp, send them as **documents** (attach → document 
 
 - Send the original file, not a photo of a signboard.
 - PNG with a transparent background is best; JPG is fine if that is all you have.
-- No logo? We use your business name in clean type — it looks good, and you can add a logo later.
+- No logo? On Business and Premium, logo design is included (2 concepts, all files). On Starter, we use your business name in clean type — it looks good, and you can add a logo later.
 
 ## What makes good content
 
