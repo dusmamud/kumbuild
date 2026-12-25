@@ -14,6 +14,9 @@ interface Props {
   /** Page-specific JSON-LD (Service, Person, ...) rendered as its own
       ld+json script next to the site-wide graph. */
   extraSchema?: unknown;
+  /** Emit `<meta name="robots" content="noindex, follow" />` (used on
+      404 pages and duplicate /work/ showcase pages). */
+  noindex?: boolean;
   /** Background of the section at the top of the page — the header bar
       matches it at rest, so there is no colour step. "surface" for pages
       whose first section is bg-surface (home hero, about intro); "paper"
@@ -22,7 +25,7 @@ interface Props {
   headerTopBg?: "paper" | "surface";
 }
 
-const { title, description, locale, dict, slug, headerTopBg = "paper", extraSchema } = Astro.props;
+const { title, description, locale, dict, slug, headerTopBg = "paper", extraSchema, noindex = false } = Astro.props;
 const nav = dict.nav;
 const v2 = dict.v2;
 const current = pageUrl(locale, slug);
@@ -184,6 +187,7 @@ const noteParts = dict.hero.note.split(" · ");
     <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important;}</style></noscript>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <meta name="theme-color" content="#faf9f6" />
     <link rel="canonical" href={canonical} />
     <meta property="og:title" content={fullTitle} />

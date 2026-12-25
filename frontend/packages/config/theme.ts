@@ -63,9 +63,15 @@ export const DARK = {
   info: "#38BDF8",
 } as const;
 
-/** Locale path prefix: default locale has none, others are prefixed. */
+/** Locale path prefix: default locale has none, others are prefixed.
+ *  Always ends the pathname with "/" to match Astro directory output and
+ *  avoid HTTP 308 redirects on internal links. */
 export function localePath(locale: Locale, path: string): string {
-  const clean = path.startsWith("/") ? path : `/${path}`;
-  if (locale === DEFAULT_LOCALE) return clean === "/" ? "/" : clean;
-  return `/${locale}${clean === "/" ? "/" : clean}`;
+  const match = path.match(/^([^?#]*)(.*)$/);
+  const rawPath = match ? match[1] : path;
+  const suffix = match ? match[2] : "";
+  const withLeading = rawPath.startsWith("/") ? rawPath : `/${rawPath}`;
+  const clean = withLeading.endsWith("/") ? withLeading : `${withLeading}/`;
+  if (locale === DEFAULT_LOCALE) return `${clean}${suffix}`;
+  return `/${locale}${clean}${suffix}`;
 }
