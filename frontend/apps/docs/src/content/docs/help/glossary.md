@@ -27,7 +27,7 @@ A private web address where you can see your website before it goes live. Only p
 
 ## Renewal
 
-The yearly payment — ₹1,999/year after your first year — that keeps your hosting, domain, security updates and backups running. See [Payments and renewal](/your-website/payments-and-renewal/).
+The yearly payment — ₹2,999/year after your first year — that keeps your hosting, domain, security updates and backups running. See [Payments and renewal](/your-website/payments-and-renewal/).
 
 ## Responsive
 

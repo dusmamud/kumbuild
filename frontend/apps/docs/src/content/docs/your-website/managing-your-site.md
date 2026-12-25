@@ -26,7 +26,7 @@ These do not need us at all:
 
 ## What you never need to worry about
 
-Hosting, security updates, backups, and keeping the site fast — all handled by us, covered by the ₹1,999/year renewal after your first year. We remind you on WhatsApp before the renewal date; nothing is charged silently. Details in [Payments and renewal](/your-website/payments-and-renewal/).
+Hosting, security updates, backups, and keeping the site fast — all handled by us, covered by the ₹2,999/year renewal after your first year. We remind you on WhatsApp before the renewal date; nothing is charged silently. Details in [Payments and renewal](/your-website/payments-and-renewal/).
 
 :::note[Want to leave?]
 Your domain, content and customer data are yours. If you ever move away, we hand over the files and help with the move — leaving never traps you.

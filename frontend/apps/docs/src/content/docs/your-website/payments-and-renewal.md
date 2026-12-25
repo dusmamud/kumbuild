@@ -31,7 +31,7 @@ Work starts when the advance arrives, and the website goes live when the balance
 
 ## The yearly renewal
 
-Your package includes the first year. After that, a yearly renewal of **₹1,999/year** keeps everything running:
+Your package includes the first year. After that, a yearly renewal of **₹2,999/year** keeps everything running:
 
 - Hosting and your domain renewal
 - Security updates and backups

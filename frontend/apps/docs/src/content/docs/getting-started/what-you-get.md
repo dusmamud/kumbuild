@@ -12,7 +12,7 @@ Every Kumbuild website is built for you — you never open a builder, write code
 - **Contact and WhatsApp** — your phone number and a WhatsApp button, so a customer can reach you in one tap.
 - **Google setup** — page titles and descriptions written for your service and your area, a sitemap submitted to Google, and guidance for your Google Maps listing. Details in [Get found on Google](/grow/get-found-on-google/).
 - **A private preview before launch** — you see the whole site on a preview link and approve it before anyone else can. Two revision rounds are free. See [Preview and revisions](/your-website/preview-and-revisions/).
-- **Your domain, hosting and security** — the first year is included in your package price; after that the ₹1,999/year renewal keeps everything running. See [Payments and renewal](/your-website/payments-and-renewal/).
+- **Your domain, hosting and security** — the first year is included in your package price; after that the ₹2,999/year renewal keeps everything running. See [Payments and renewal](/your-website/payments-and-renewal/).
 - **Your content stays yours** — domain, content and customer data belong to you. If you ever move away, we hand over the files and help with the move.
 
 ## What is NOT included
@@ -26,11 +26,12 @@ Every Kumbuild website is built for you — you never open a builder, write code
 
 | Package | Price |
 | --- | --- |
-| Starter | ₹3,999 |
-| Business | ₹7,999 |
-| Premium | ₹14,999 |
+| Starter | ₹7,999 |
+| Business | ₹14,999 |
+| Premium | ₹24,999 |
+| Store (online shop) | ₹49,999+ |
 
-The yearly renewal (₹1,999/year) is the same for every package. If you are unsure which package fits, pick the closest one on the order form — we confirm the right fit with you on WhatsApp before any payment.
+The yearly renewal (₹2,999/year) is the same for every package. If you are unsure which package fits, pick the closest one on the order form — we confirm the right fit with you on WhatsApp before any payment.
 
 ## Next step
 

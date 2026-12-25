@@ -17,7 +17,7 @@ Business name, services and prices, WhatsApp number, address, timings, and real 
 
 ## How much will a website cost?
 
-Starter ₹3,999, Business ₹7,999, Premium ₹14,999. Yearly renewal is ₹1,999. See [Payments and renewal](/your-website/payments-and-renewal/) for how the two payments work.
+Starter ₹7,999, Business ₹14,999, Premium ₹24,999. Yearly renewal is ₹2,999. See [Payments and renewal](/your-website/payments-and-renewal/) for how the two payments work.
 
 ## How do I pay?
 
