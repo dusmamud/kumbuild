@@ -14,8 +14,8 @@ export const NAV_LINKS = [
   { label: "Latest", href: "/#latest" },
   { label: "Topics", href: "/#topics" },
   { label: "FAQ", href: "/#faq" },
-  { label: "Help docs", href: "https://docs.kumbuild.com" },
-  { label: "Main site", href: "https://kumbuild.com" },
+  { label: "Help docs", href: "https://docs.kumbuild.com/" },
+  { label: "Main site", href: "https://kumbuild.com/" },
 ];
 
 export const BLOG_FAQS = [
